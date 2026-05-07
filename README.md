@@ -65,12 +65,9 @@ php artisan serve
 
 ---
 
-### Acessos
+### Acesso
 
-| Interface | URL |
-|---|---|
-| Portal do cliente | http://localhost:8000/login |
-| Painel admin/técnico | http://localhost:8000/admin |
+Abra http://localhost:8000/login — o sistema redireciona automaticamente cada perfil após o login.
 
 ### Credenciais de teste
 
@@ -79,5 +76,3 @@ php artisan serve
 | Administrador | `admin@solva.com` | `password` |
 | Técnico | `joao@solva.com` | `password` |
 | Cliente | `maria@empresa.com` | `password` |
-
-> O login em `/login` redireciona automaticamente: admin e técnico vão para `/admin`, clientes vão para `/meus-chamados`.
